@@ -1,0 +1,70 @@
+{
+  "hash": "92e21cac",
+  "configHash": "444f5889",
+  "lockfileHash": "b53565f1",
+  "browserHash": "6258e456",
+  "optimized": {
+    "@angular/common": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "b6b936d3",
+      "needsInterop": false
+    },
+    "@angular/common/http": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/http.mjs",
+      "file": "@angular_common_http.js",
+      "fileHash": "a4cf4c1f",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "68143fa4",
+      "needsInterop": false
+    },
+    "@angular/forms": {
+      "src": "../../../../../../node_modules/@angular/forms/fesm2022/forms.mjs",
+      "file": "@angular_forms.js",
+      "fileHash": "5b1b0727",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "e2556aa6",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "1949ebaf",
+      "needsInterop": false
+    },
+    "rxjs": {
+      "src": "../../../../../../node_modules/rxjs/dist/esm5/index.js",
+      "file": "rxjs.js",
+      "fileHash": "d62288a0",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-XWSFOQQV": {
+      "file": "chunk-XWSFOQQV.js"
+    },
+    "chunk-T23XYVAQ": {
+      "file": "chunk-T23XYVAQ.js"
+    },
+    "chunk-RKCZNOGB": {
+      "file": "chunk-RKCZNOGB.js"
+    },
+    "chunk-QQHDHHMZ": {
+      "file": "chunk-QQHDHHMZ.js"
+    },
+    "chunk-OUKMFLVI": {
+      "file": "chunk-OUKMFLVI.js"
+    },
+    "chunk-GUMF56IT": {
+      "file": "chunk-GUMF56IT.js"
+    }
+  }
+}
